@@ -2,6 +2,10 @@
 
 A free, open-source educational calculator for image pixel dimensions, PPI-based print sizes and ideal crop-area estimates for common frame ratios. It works locally in a desktop or mobile browser. No account, image upload, paid API, tracking or third-party runtime library is needed.
 
+## Practical guide
+
+- [Printable art sizes: one file per ratio or every frame size?](PRINT-RATIO-GUIDE.md) — ratio families, pixel examples, crop loss and a lean downloadable-art package.
+
 ## Use
 
 Download the files, keep them together and open `index.html` in a browser. Enter the actual image width and height in pixels, choose 150, 240 or 300 PPI, and choose inches or centimetres. Swap orientation or reset the example with the buttons.
