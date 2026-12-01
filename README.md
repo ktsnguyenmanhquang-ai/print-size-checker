@@ -8,7 +8,9 @@ A free, open-source educational calculator for image pixel dimensions, PPI-based
 
 ## Use
 
-Download the files, keep them together and open `index.html` in a browser. Enter the actual image width and height in pixels, choose 150, 240 or 300 PPI, and choose inches or centimetres. Swap orientation or reset the example with the buttons.
+[Open the free Print Size Checker in your browser](https://ktsnguyenmanhquang-ai.github.io/print-size-checker/).
+
+Or download the files, keep them together and open `index.html` in a browser. Enter the actual image width and height in pixels, choose 150, 240 or 300 PPI, and choose inches or centimetres. Swap orientation or reset the example with the buttons.
 
 Example: 6000 × 9000 pixels at 300 PPI is 20 × 30 inches, or 50.8 × 76.2 cm. A 4:5 crop of this portrait image preserves 6000 × 7500 ideal pixels and removes about 16.67% of its area.
 
