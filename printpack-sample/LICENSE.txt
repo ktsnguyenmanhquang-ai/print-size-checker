@@ -1,0 +1,5 @@
+LittleWorks Lab — free sample license, version 1.0
+
+These samples are provided without charge for personal, classroom and internal business evaluation. You may use worksheets or image exports you generate in your own work. Keep the supplied folders and notices together. Do not resell or redistribute the tools themselves as a template/package, or treat this free preview as the commercial source-kit license. Paid full editions carry their own licenses.
+
+The worksheet PDF module includes pdf-lib under the MIT license in products/sheetsprout/LICENSE-PDFLIB.txt. That third-party license remains applicable to pdf-lib.

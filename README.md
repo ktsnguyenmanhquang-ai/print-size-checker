@@ -30,7 +30,7 @@ LittleWorks Lab also publishes PrintPack Studio, a separate paid local-browser t
 - [Try the limited free Starter Samples](https://quangmanh8.gumroad.com/l/littleworks-free-starter-samples?utm_source=github&utm_medium=readme&utm_campaign=print_size_checker)
 - [PrintPack Studio product details and limits](https://quangmanh8.gumroad.com/l/printpack-studio?utm_source=github&utm_medium=readme&utm_campaign=print_size_checker)
 
-The source published in this repository is this free calculator only, not the paid exporter. Development used AI assistance. The arithmetic is deterministic and does not call an AI service.
+The root files contain the free educational calculator, not the paid exporter. The separate `printpack-sample/` folder contains a limited image-export preview under its own free sample license; no full paid edition is included. Development used AI assistance. The arithmetic is deterministic and does not call an AI service.
 
 ## Check the arithmetic
 
@@ -38,4 +38,4 @@ With Node.js installed, run `node test.js`. No package installation is needed. T
 
 ## License
 
-MIT — copyright 2026 Manh Quang / LittleWorks Lab.
+The educational calculator in the root is MIT — copyright 2026 Manh Quang / LittleWorks Lab. The separate `printpack-sample/` folder uses its supplied [free sample license](printpack-sample/LICENSE.txt), retained from the Starter Samples package; it is not covered by the root MIT grant.
