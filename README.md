@@ -27,6 +27,7 @@ The calculator compares 2:3, 3:4, 4:5, 11:14 and ideal ISO A (1:√2) proportion
 
 LittleWorks Lab also publishes PrintPack Studio, a separate paid local-browser tool for preparing actual artwork exports. This calculator is independent and completely usable without that purchase.
 
+- [Try the instant 800 px browser sample](https://ktsnguyenmanhquang-ai.github.io/print-size-checker/printpack-sample/) — one image, 2:3, crop or fit; a separate preview with no account or ZIP extraction needed.
 - [Try the limited free Starter Samples](https://quangmanh8.gumroad.com/l/littleworks-free-starter-samples?utm_source=github&utm_medium=readme&utm_campaign=print_size_checker)
 - [PrintPack Studio product details and limits](https://quangmanh8.gumroad.com/l/printpack-studio?utm_source=github&utm_medium=readme&utm_campaign=print_size_checker)
 
